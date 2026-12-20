@@ -8,6 +8,8 @@ My work today is mostly around **production ML, decision systems, AI agents, RAG
 
 A lot of what interests me sits in the gap between *“the model works”* and *“the system works.”*
 
+[Ojaas Hampiholi’s portfolio](https://ojaashampiholi.github.io/Portfolio_Ojaas_H/) — production ML case studies, independent AI evaluation research, and technical writing.
+
 ### What I'm interested in
 
 * **Production ML & decision systems**
